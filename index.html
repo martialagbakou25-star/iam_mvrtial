@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+    <link rel="stylesheet" href="./Css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- font-awesome -->
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="#" class="logo"><span>Martial Agbakou</span></a>
+        <ul class="nav-links">
+            <li>
+                <a href="#about">About</a>
+            </li>
+
+            <li>
+                <a href="#experience">Experience</a>
+            </li>
+
+            <li>
+                <a href="#projects">Projects</a>
+            </li>
+
+            <li>
+                <a href="#contact">Contact</a>
+            </li>
+        </ul>
+
+        <i class="fa-solid fa-bars" id="menu-icon"></i>
+
+        <a href="https://github.com/" target="_blank" class="visit-btn">
+            Voir mon GitHub
+        </a>
+    </header>
+
+    <section id="about" class="about">
+        <div class="about-container">
+            <img src="./Images/Photo.jpeg" alt="">
+
+            <div class="info-box">
+                <div class="text">
+                    <h3>Salut, Je suis</h3>
+                    <h1>Martial Agbakou</h1>
+                    <span>Developpeur Full Stack</span>
+                </div>
+
+                <div class="btn-group">
+                    <a href="" class="btn" >
+                        Télécharger mon CV
+                    </a>
+                    <a href="#contact" class="btn">Me contacter</a>
+                </div>
+
+                <div class="socials">
+                    <i class="fa-brands fa-github"></i>
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-instagram    "></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="experience">
+
+        <h2 class="section-title"></h2>
+
+        <div class="experience-info">
+            <div class="grid">
+                <div class="grid-card">
+                    <i class="fa-solid fa-code"></i>
+                    <span>Développement Frontend</span>
+                    <h3>1 an d'expérience</h3>
+                    <p>Création d'interfaces modernes et responsives avec HTML, CSS, JavaScript et React.
+                        Je mets un point d'honneur à offrir une excellente expérience utilisateur.</p>
+                </div>
+
+                <div class="grid-card">
+                    <i class="fa-solid fa-file-code"></i>
+                    <span>Développement Backend</span>
+                    <h3>1 an d'expérience</h3>
+                    <p>Développement d'API REST sécurisées avec Node.js, Express.js et MongoDB.
+                        Gestion de l'authentification, des bases de données et des serveurs.</p>
+                </div>
+
+                <div class="grid-card">
+                    <i class="fa-solid fa-laptop"></i>
+                    <span>UI / UX & Responsive Design</span>
+                    <h3>Design moderne</h3>
+                    <p>Création de sites web adaptés aux ordinateurs, tablettes et smartphones
+                        avec une attention particulière portée à la performance et à l'accessibilité.</p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section id="projects" class="projects">
+
+        <h2 class="section-title">Recent Projects</h2>
+
+        <div class="projects-grid">
+            <div class="project-card">
+                <img src="" alt="">
+                <h3>Site Web Restaurant</h3>
+                <p>Conception d'un site vitrine moderne présentant les menus, les spécialités,
+                    les boissons et les informations de contact d'un restaurant.</p>
+                <div class="btn-group">
+                    <div class="btn">Live Demo</div>
+                    <div class="btn">Github Repo</div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="" alt="">
+                <h3>Gestionnaire de Mémoires</h3>
+                <p>Application Full Stack permettant d'ajouter, rechercher, modifier et supprimer
+                    des mémoires universitaires avec Node.js, Express et MongoDB. </p>
+                <div class="btn-group">
+                    <div class="btn">Live Demo</div>
+                    <div class="btn">Github Repo</div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="" alt="">
+                <h3>Portfolio Personnel</h3>
+                <p> Portfolio professionnel présentant mes compétences, mes projets et mes coordonnées
+                    avec un design moderne et responsive.</p>
+                <div class="btn-group">
+                    <div class="btn">Live Demo</div>
+                    <div class="btn">Github Repo</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+
+        <h2 class="section-title">Me Contacter</h2>
+
+        <form class="contact-form">
+
+            <div class="input-box">
+                <input type="text" placeholder="Votre nom" required>
+            </div>
+
+            <div class="input-box">
+                <input type="email" placeholder="Votre adresse e-mail" required>
+            </div>
+
+            <div class="input-box">
+                <textarea placeholder="Écrivez votre message..." rows="6" required></textarea>
+            </div>
+
+            <button type="submit" class="btn">
+                Envoyer le message
+            </button>
+
+        </form>
+
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-logo">
+                <h2>Martial Agbakou</h2>
+                <p>Développeur Full Stack</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#about">À propos</a>
+                <a href="#experience">Expérience</a>
+                <a href="#projects">Projets</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="footer-socials">
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <p class="copyright">
+            © 2026 Martial Agbakou. Tous droits réservés.
+        </p>
+    </footer>
+    <script src="./Js/script.js"></script>
+</body>
+
+</html>
